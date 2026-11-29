@@ -1,0 +1,15 @@
+{
+    "configurations": [
+      {
+        "name": "Win32",
+        "includePath": [
+          "${workspaceFolder}/**"
+        ],
+        "compilerPath": "E:/msys/clang64/bin/clang.exe",
+        "cStandard": "c17",
+        "cppStandard": "c++23",
+        "intelliSenseMode": "windows-clang-x64"
+      }
+    ],
+    "version": 4
+  }
